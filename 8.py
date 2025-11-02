@@ -3,8 +3,6 @@ import vk_api
 from random import choice, randrange
 from vk_api.longpoll import VkLongPoll,VkEventType
 
-TOKEN = 'vk1.a.4INGsfm8qU-RdS7NLrEjusTqxY9ZfDk6nWVjNb1RbnuWzj5y8xePZ9_Y-9TRdKhYXOli5ZIdcmtLRmooKE3uZZH58yhJdle3TsDbeatoA3Xau8XB7sNISRtET7oGrIm4AttTeWNG-zaz74cNxAfltmfAXWqO14hlSRopOkqiejuBWQSrLD1Ru8yLgpyNvFDci9Of1yXCVy08h6LueWCong'
-
 
 vk_session = vk_api.VkApi(token=TOKEN)
 LongPoll = VkLongPoll(vk_session)
@@ -45,4 +43,5 @@ for event in LongPoll.listen():
                    
                    
                    
+
             vk.messages.send(user_id=event.user_id,message=out,random_id=randrange(1,1000000))
